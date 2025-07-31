@@ -4,6 +4,7 @@
     "license": "proprietary",
     "type": "library",
     "keywords": ["exceptions"],
+    "homepage": "https://ovvio.pro",
     "authors": [
         {
             "name": "Nazir Khusnutdinov",
