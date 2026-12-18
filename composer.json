@@ -15,7 +15,7 @@
     "prefer-stable": true,
     "minimum-stability": "dev",
     "require": {
-        "php": ">=8.4"
+        "php": ">=8.5.12"
     },
     "autoload": {
         "psr-4": { "Ovvio\\Exceptions\\": "src/" }
