@@ -7,3 +7,9 @@ composer.lock
 /.env.*.local
 /vendor/
 ###< symfony/framework-bundle ###
+
+###> friendsofphp/php-cs-fixer ###
+# PHP CS Fixer configuration
+/.php-cs-fixer.cache
+/.php-cs-fixer.php
+###< friendsofphp/php-cs-fixer ###

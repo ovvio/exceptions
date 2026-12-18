@@ -9,13 +9,13 @@ use Ovvio\Exceptions\Specification\ExceptionsSpecification;
 class BaseLogicException extends \LogicException implements Interface\ExceptionInterface
 {
     public function __construct(
-        null|string $message,
+        ?string $message,
         int $code = Exceptions::EXCEPTION_CODE_DEFAULT,
-        null|\Throwable $previous = null,
+        ?\Throwable $previous = null,
     ) {
         ExceptionsSpecification::isValidExceptionCode(code: $code);
 
-        $message = $message ?? self::getDefaultMessage();
+        $message ??= self::getDefaultMessage();
 
         parent::__construct(message: $message, code: $code, previous: $previous);
     }

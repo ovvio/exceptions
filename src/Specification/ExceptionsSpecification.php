@@ -4,7 +4,6 @@ declare(strict_types=1);
 
 namespace Ovvio\Exceptions\Specification;
 
-use Ovvio\Exceptions\BaseLogicException;
 use Ovvio\Exceptions\Exceptions;
 use Ovvio\Exceptions\SpecificationDefaultException;
 
@@ -13,12 +12,10 @@ use function key_exists;
 /**
  * Exceptions specification
  */
-final class ExceptionsSpecification extends BaseLogicException
+final class ExceptionsSpecification
 {
     /**
-     * User name
-     *
-     * @param string $username User name
+     * @param int $code Code
      */
     public static function isValidExceptionCode(int $code): void
     {
